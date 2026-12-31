@@ -4,6 +4,8 @@ All notable changes to Social Mapping are documented here.
 
 ## [Unreleased]
 
+- Update `parse5` in the test tooling to 8.1.1 to clear its high-severity advisory in the dependency audit.
+
 ## [1.0.2] - 2026-11-26
 
 - Update development dependencies to address build and test tool advisories.
